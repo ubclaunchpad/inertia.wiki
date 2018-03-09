@@ -7,4 +7,4 @@ $> inertia $REMOTE init
 ```
 
 ## v0.1.0
-**March 6th** - Initial release
+**March 6th, 2018** - Initial release
