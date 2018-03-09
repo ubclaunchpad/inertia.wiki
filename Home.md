@@ -7,6 +7,7 @@
 ***
 
 * [README](https://github.com/ubclaunchpad/inertia/blob/master/README.md)
+* [How Inertia Works](https://github.com/ubclaunchpad/inertia#how-it-works)
 * [Daemon Releases](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
 * [VPS Compatibility](https://github.com/ubclaunchpad/inertia/wiki/VPS-Compatibility)
 
