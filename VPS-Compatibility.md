@@ -1,0 +1,1 @@
+Inertia is designed to work with any platform that supports Docker.
