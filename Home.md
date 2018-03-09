@@ -1,1 +1,11 @@
-Welcome to the Inertia wiki!
+<p align="center">
+<img src="https://github.com/ubclaunchpad/inertia/raw/master/.static/inertia-with-name.png" width="25%" />
+</p>
+
+<p align="center">Welcome to the Inertia wiki!</p>
+
+***
+
+* [README](https://github.com/ubclaunchpad/inertia/blob/master/README.md)
+* [Daemon Releases](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
+* [VPS Compatibility](https://github.com/ubclaunchpad/inertia/wiki/VPS-Compatibility)
