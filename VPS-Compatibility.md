@@ -1,7 +1,7 @@
 Inertia is designed to work with any platform that supports Docker. For the most part, Inertia will be able to install Docker and set up the Inertia daemon without any extra intervention. This page documents confirmed Inertia behaviour on various VPS platforms, though it is not exhaustive.
 
 VPS Platform | Min. Inertia Version | Notes
------------- | :------------------: | ---
+:----------: | :------------------: | ---
 Ubuntu 14.04+ | `v0.1.0` | 
 Centos 7+ | `v0.1.0` | 
 Debian 8+ | `v0.1.0` | 
