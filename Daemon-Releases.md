@@ -7,4 +7,5 @@ $> inertia $REMOTE init
 ```
 
 ## v0.1.0
+**March 10th, 2018** - Critical fixes to continuous deployment and branch switching
 **March 6th, 2018** - Initial release
