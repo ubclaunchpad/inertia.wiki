@@ -1,3 +1,5 @@
+At the moment, Inertia requires that your project be hosted on GitHub, and can deploy the following project types:
+
 Type | Min. Inertia Version | Notes
 :----------: | :------------------: | ---
 docker-compose | `v0.1.0` | 
