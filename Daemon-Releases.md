@@ -6,6 +6,10 @@ A tagged Inertia CLI (ie `v0.1.0`) will work with any daemon image with the same
 $> inertia $REMOTE init
 ```
 
+## v0.2.0
+
+**April 15th, 2018** - Initial release
+
 ## v0.1.1
 
 **March 17th, 2018** - Initial release
