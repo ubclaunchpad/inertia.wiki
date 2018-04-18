@@ -11,5 +11,6 @@
 * [Daemon Releases](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
 * [Project Compatibility](https://github.com/ubclaunchpad/inertia/wiki/Project-Compatibility)
 * [VPS Compatibility](https://github.com/ubclaunchpad/inertia/wiki/VPS-Compatibility)
+* [Contributing](https://github.com/ubclaunchpad/inertia/blob/master/.github/CONTRIBUTING.md#contributing)
 
 ***
