@@ -7,10 +7,13 @@
 ***
 
 * [Getting Started](https://github.com/ubclaunchpad/inertia#package-getting-started)
+* Releases
+    * [CLI](https://github.com/ubclaunchpad/inertia/releases)
+    * [Daemon](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
+* Compatibility
+    * [Project Types](https://github.com/ubclaunchpad/inertia/wiki/Project-Compatibility)
+    * [VPS Platforms](https://github.com/ubclaunchpad/inertia/wiki/VPS-Compatibility)
 * [How Inertia Works](https://github.com/ubclaunchpad/inertia#how-it-works)
-* [Daemon Releases](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
-* [Project Compatibility](https://github.com/ubclaunchpad/inertia/wiki/Project-Compatibility)
-* [VPS Compatibility](https://github.com/ubclaunchpad/inertia/wiki/VPS-Compatibility)
 * [Contributing](https://github.com/ubclaunchpad/inertia/blob/master/.github/CONTRIBUTING.md#contributing)
 
 ***
