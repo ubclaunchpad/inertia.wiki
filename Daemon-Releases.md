@@ -8,6 +8,8 @@ $> inertia $REMOTE init
 
 ## v0.2.0
 
+**April 18th, 2018** - Disabled Inertia Web scaffold
+
 **April 15th, 2018** - Initial release
 
 ## v0.1.1
