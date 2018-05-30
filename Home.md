@@ -7,6 +7,7 @@
 ***
 
 * [Getting Started](https://github.com/ubclaunchpad/inertia#package-getting-started)
+* [CLI Documentation](https://godoc.org/github.com/ubclaunchpad/inertia)
 * Releases
     * [CLI](https://github.com/ubclaunchpad/inertia/releases)
     * [Daemon](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
