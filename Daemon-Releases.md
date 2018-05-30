@@ -6,6 +6,8 @@ A tagged Inertia CLI (ie `v0.1.0`) will work with any daemon image with the same
 $> inertia $REMOTE init
 ```
 
+The daemon's DockerHub repository can be found [here](https://hub.docker.com/r/ubclaunchpad/inertia/).
+
 ## v0.3.0
 
 **April 28th, 2018** - Initial release
