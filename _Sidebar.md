@@ -1,7 +1,7 @@
 * [Getting Started](https://github.com/ubclaunchpad/inertia#package-getting-started)
 * [CLI Documentation](https://godoc.org/github.com/ubclaunchpad/inertia)
 * Releases
-    * [CLI](https://github.com/ubclaunchpad/inertia/releases)
+    * [CLI Binaries](https://github.com/ubclaunchpad/inertia/releases/latest)
     * [Daemon](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
 * Compatibility
     * [Project Types](https://github.com/ubclaunchpad/inertia/wiki/Project-Compatibility)
