@@ -16,7 +16,7 @@
     * [VPS Platforms](https://github.com/ubclaunchpad/inertia/wiki/VPS-Compatibility)
 * How Inertia Works
     * [Motivation and Design](https://github.com/ubclaunchpad/inertia#how-it-works)
-    * [Daemon Architecture and Build Procedures]()
+    * [Daemon Architecture and Build Procedures](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Architecture-and-Build-Procedures)
     * [Web App Architecture](https://github.com/ubclaunchpad/inertia/wiki/Web-App-Architecture)
 * [Contributing](https://github.com/ubclaunchpad/inertia/blob/master/.github/CONTRIBUTING.md#contributing)
 
