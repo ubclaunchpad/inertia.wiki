@@ -11,5 +11,5 @@
     * [Daemon Architecture and Build Procedures](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Architecture-and-Build-Procedures)
     * [Web App Architecture](https://github.com/ubclaunchpad/inertia/wiki/Web-App-Architecture)
 * Contributing
-     * [Codebase Guide](https://github.com/ubclaunchpad/inertia/blob/master/CONTRIBUTING.md#contributing)
+     * [Guide](https://github.com/ubclaunchpad/inertia/blob/master/CONTRIBUTING.md#contributing)
      * [Issues](https://github.com/ubclaunchpad/inertia/issues)
