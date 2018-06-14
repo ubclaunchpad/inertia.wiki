@@ -6,7 +6,7 @@ The daemon is a server that exposes a number of endpoints over HTTPS. Both the C
 
 Internally, `inertiad` is backed by BoltDB, an embedded key-value store, which is used to persist data across daemon restarts. Currently, this includes encrypted user credentials and environment values. 
 
-The daemon uses Docker's Golang client to communicate with the host's Docker socket, which is mounted into the daemon at startup.
+The daemon uses Docker's Golang client to communicate with the host's Docker socket, which is mounted into the daemon's container at startup.
 
 ## Build Procedures
 
