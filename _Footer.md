@@ -1,6 +1,6 @@
 <p align="center">
 <a href="https://github.com/ubclaunchpad/inertia#swag">
-<img src="https://img.shields.io/badge/Deploying%20with-Inertia-blue.svg" />
+<img src="https://img.shields.io/badge/deploying%20with-inertia-blue.svg" />
 </a>
 
 <a href="https://godoc.org/github.com/ubclaunchpad/inertia">
