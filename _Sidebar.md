@@ -10,7 +10,7 @@
 * How Inertia Works
     * [Motivation, Design, and Overview](https://github.com/ubclaunchpad/inertia#how-it-works)
     * [Daemon](https://github.com/ubclaunchpad/inertia/wiki/Daemon)
-    * [Web](https://github.com/ubclaunchpad/inertia/wiki/Web)
+    * [Web App](https://github.com/ubclaunchpad/inertia/wiki/Web-App)
     * [Test Pipeline](https://github.com/ubclaunchpad/inertia/wiki/Test-Pipeline)
 * Contributing
      * [Guide](https://github.com/ubclaunchpad/inertia/blob/master/CONTRIBUTING.md#contributing)
