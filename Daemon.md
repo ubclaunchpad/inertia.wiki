@@ -8,6 +8,32 @@ Internally, `inertiad` is backed by BoltDB, an embedded key-value store, which i
 
 The daemon uses Docker's Golang client to communicate with the host's Docker socket, which is mounted into the daemon's container at startup.
 
+## API
+
+### Core
+
+Endpoint | Method | Function
+:---------- | :------------------: | ---
+`/` | `ANY` | Returns "ok" if daemon is online
+`/webhook` | `POST` | Receives payloads from a git host (ie GitHub)
+`/status` | `GET` | Returns information about current state of daemon
+`/up` | `POST` | Brings project online on remote
+`/down` | `POST` | Brings project offline on remote
+`/reset` | `POST` | Resets remote deployment configuration
+`/env` | `POST` | Set/remove custom environment variables
+`/env` | `GET` | Retrieves and lists custom environment variables
+
+### Users
+
+Endpoint | Method | Function
+:---------- | :------------------: | ---
+`user/login` | `POST` | Logs in user with given credentials
+`user/logout` | `POST` | Logs out user
+`user/listusers` | `GET` | Lists currently registered users
+`user/adduser` | `POST` | Adds user with given credentials
+`user/removeuser` | `POST` | Removes user
+`user/resetusers` | `POST` | Resets all users
+
 ## Build Procedures
 
 Docker-compose and Heroku are currently backed by containerized versions of `docker-compose` and `herokuish` respectively, and Dockerfile builds are executed through a custom `docker build` implementation using the Go API.
