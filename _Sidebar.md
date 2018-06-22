@@ -9,7 +9,7 @@
     * [VPS Platforms](https://github.com/ubclaunchpad/inertia/wiki/VPS-Compatibility)
 * How Inertia Works
     * [Motivation, Design, and Overview](https://github.com/ubclaunchpad/inertia#how-it-works)
-    * [Daemon](https://github.com/ubclaunchpad/inertia/wiki/Daemon)
+    * [Daemon and API](https://github.com/ubclaunchpad/inertia/wiki/Daemon-and-API)
     * [Web App](https://github.com/ubclaunchpad/inertia/wiki/Web-App)
     * [Test Pipeline](https://github.com/ubclaunchpad/inertia/wiki/Test-Pipeline)
 * Contributing
