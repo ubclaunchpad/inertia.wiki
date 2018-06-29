@@ -1,6 +1,6 @@
 * Using Inertia
     * [Getting Started](https://github.com/ubclaunchpad/inertia#package-getting-started)
-    * [CLI Documentation](https://godoc.org/github.com/ubclaunchpad/inertia)
+    * [Documentation](https://godoc.org/github.com/ubclaunchpad/inertia)
 * Releases
     * [CLI Binaries](https://github.com/ubclaunchpad/inertia/releases/latest)
     * [Daemon](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
