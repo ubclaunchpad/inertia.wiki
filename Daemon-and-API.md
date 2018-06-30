@@ -27,6 +27,7 @@ Endpoint | Method | Function
 
 Endpoint | Method | Function
 :---------- | :------------------: | ---
+`user/validate` | `GET` | Blank endpoint for validating a token
 `user/login` | `POST` | Logs in user with given credentials
 `user/logout` | `POST` | Logs out user
 `user/listusers` | `GET` | Lists currently registered users
