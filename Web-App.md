@@ -6,4 +6,4 @@ Inertia's web app is built and included in the Inertia daemon's Docker container
 
 ### Design
 
-https://projects.invisionapp.com/share/PBKNYUOVMHC#/screens/302194281
+https://app.zeplin.io/project/5b09a43c55faa0b37bb43879
