@@ -8,6 +8,10 @@ Internally, `inertiad` is backed by BoltDB, an embedded key-value store, which i
 
 The daemon uses Docker's Golang client to communicate with the host's Docker socket, which is mounted into the daemon's container at startup.
 
+The following graph gives an overview of the project's package structure:
+
+![inertia architecture](https://user-images.githubusercontent.com/23356519/44950287-8d5d5980-adf8-11e8-9bef-ed8e18a5a5b5.png)
+
 ## API
 
 ### Core
