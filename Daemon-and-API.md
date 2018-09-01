@@ -10,7 +10,7 @@ The daemon uses Docker's Golang client to communicate with the host's Docker soc
 
 The following graph gives an overview of the project's package structure:
 
-![inertia architecture](https://user-images.githubusercontent.com/23356519/44950287-8d5d5980-adf8-11e8-9bef-ed8e18a5a5b5.png)
+![architecture](https://user-images.githubusercontent.com/23356519/44950328-b9c5a580-adf9-11e8-905b-0118b0f00a9e.png)
 
 ## API
 
