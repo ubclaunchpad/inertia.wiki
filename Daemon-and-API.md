@@ -10,7 +10,7 @@ The daemon uses Docker's Golang client to communicate with the host's Docker soc
 
 The following graph gives an overview of the project's package structure:
 
-![architecture](https://user-images.githubusercontent.com/23356519/44950328-b9c5a580-adf9-11e8-905b-0118b0f00a9e.png)
+![architecture](https://user-images.githubusercontent.com/23356519/44950343-39ec0b00-adfa-11e8-8840-de80a3b5b8ce.png)
 
 ## API
 
