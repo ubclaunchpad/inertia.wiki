@@ -29,13 +29,13 @@ Endpoint | Method | Function
 
 Endpoint | Method | Function
 :---------- | :------------------: | ---
-`user/validate` | `GET` | Blank endpoint for validating a token
-`user/login` | `POST` | Logs in user with given credentials
-`user/logout` | `POST` | Logs out user
-`user/list` | `GET` | Lists currently registered users
-`user/add` | `POST` | Adds user with given credentials
-`user/remove` | `POST` | Removes user
-`user/reset` | `POST` | Resets all users
+`/user/validate` | `GET` | Blank endpoint for validating a token
+`/user/login` | `POST` | Logs in user with given credentials
+`/user/logout` | `POST` | Logs out user
+`/user/list` | `GET` | Lists currently registered users
+`/user/add` | `POST` | Adds user with given credentials
+`/user/remove` | `POST` | Removes user
+`/user/reset` | `POST` | Resets all users
 
 ## Build Procedures
 
