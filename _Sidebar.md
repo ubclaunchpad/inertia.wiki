@@ -10,6 +10,7 @@
 * How Inertia Works
     * [Motivation, Design, and Overview](https://github.com/ubclaunchpad/inertia#how-it-works)
     * [Continuous Deployment?](https://github.com/ubclaunchpad/inertia/wiki/Continuous-Deployment%3F)
+    * [Architecture](https://github.com/ubclaunchpad/inertia/wiki/Architecture)
     * [Daemon and API](https://github.com/ubclaunchpad/inertia/wiki/Daemon-and-API)
     * [Web App](https://github.com/ubclaunchpad/inertia/wiki/Web-App)
     * [Test Pipeline](https://github.com/ubclaunchpad/inertia/wiki/Test-Pipeline)
