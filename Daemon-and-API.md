@@ -1,6 +1,6 @@
 The Inertia daemon (`inertiad`) is the component of Inertia that runs on your remote VPS. It manages your deployed projects.
 
-## Daemon Architecture
+## Daemon
 
 The daemon is a server that exposes a number of endpoints over HTTPS. Both the CLI and the web app communicates with and controls the daemon through these endpoints.
 
@@ -8,9 +8,7 @@ Internally, `inertiad` is backed by BoltDB, an embedded key-value store, which i
 
 The daemon uses Docker's Golang client to communicate with the host's Docker socket, which is mounted into the daemon's container at startup.
 
-The following graph gives an overview of the project's package structure:
-
-![architecture](https://user-images.githubusercontent.com/23356519/44950343-39ec0b00-adfa-11e8-8840-de80a3b5b8ce.png)
+See the [Architecture](https://github.com/ubclaunchpad/inertia/wiki/Architecture) page for more details.
 
 ## API
 
