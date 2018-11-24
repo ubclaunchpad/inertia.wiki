@@ -1,6 +1,5 @@
 * Using Inertia
     * [Getting Started](https://github.com/ubclaunchpad/inertia#package-getting-started)
-    * [Documentation](https://godoc.org/github.com/ubclaunchpad/inertia)
 * Releases
     * [CLI Binaries](https://github.com/ubclaunchpad/inertia/releases/latest)
     * [Daemon](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
@@ -11,6 +10,7 @@
     * [Motivation, Design, and Overview](https://github.com/ubclaunchpad/inertia#how-it-works)
     * [Continuous Deployment?](https://github.com/ubclaunchpad/inertia/wiki/Continuous-Deployment%3F)
     * [Architecture](https://github.com/ubclaunchpad/inertia/wiki/Architecture)
+    * [Source Code Documentation](https://godoc.org/github.com/ubclaunchpad/inertia)
     * [Daemon and API](https://github.com/ubclaunchpad/inertia/wiki/Daemon-and-API)
     * [Web App](https://github.com/ubclaunchpad/inertia/wiki/Web-App)
     * [Test Pipeline](https://github.com/ubclaunchpad/inertia/wiki/Test-Pipeline)
