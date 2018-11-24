@@ -36,6 +36,8 @@ Endpoint | Method | Function
 `/user/add` | `POST` | Adds user with given credentials
 `/user/remove` | `POST` | Removes user
 `/user/reset` | `POST` | Resets all users
+`/user/totp/enable`  | `POST` | Enables TOTP for user
+`/user/totp/disable`  | `POST` | Disables TOTP for user
 
 ## Build Procedures
 
