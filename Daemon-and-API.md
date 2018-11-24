@@ -41,4 +41,4 @@ Endpoint | Method | Function
 
 ## Build Procedures
 
-Docker-compose and Heroku are currently backed by containerized versions of `docker-compose` and `herokuish` respectively, and Dockerfile builds are executed through a custom `docker build` implementation using the Go API.
+Docker-compose is currently backed by a containerized version of `docker-compose`, and Dockerfile builds are executed through a custom `docker build` implementation using the Go API. The build code can be found in [package `build`](https://godoc.org/github.com/ubclaunchpad/inertia/daemon/inertiad/build). The legacy build code - used prior to v0.5.0, which included support for Heroku-style builds via `herokuish` - can be found in  [`bobheadxi/go-build`](https://godoc.org/github.com/bobheadxi/go-build).
