@@ -1,5 +1,7 @@
 * Using Inertia
     * [Getting Started](https://github.com/ubclaunchpad/inertia#package-getting-started)
+    * [Instance Provisioning](https://github.com/ubclaunchpad/inertia/wiki/Instance-Provisioning)
+    * [2-Factor Authentication](https://github.com/ubclaunchpad/inertia/wiki/2-Factor-Authentication)
 * Releases
     * [CLI Binaries](https://github.com/ubclaunchpad/inertia/releases/latest)
     * [Daemon](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
