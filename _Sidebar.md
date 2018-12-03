@@ -15,7 +15,7 @@
     * [Architecture](https://github.com/ubclaunchpad/inertia/wiki/Architecture)
     * [Daemon, API, and Builds](https://github.com/ubclaunchpad/inertia/wiki/Daemon,-API,-and-Builds)
     * [Web App](https://github.com/ubclaunchpad/inertia/wiki/Web-App)
-    * [CI Pipeline](https://github.com/ubclaunchpad/inertia/wiki/Test-Pipeline)
+    * [CI Pipeline](https://github.com/ubclaunchpad/inertia/wiki/CI-Pipeline)
     * [Documentation](https://godoc.org/github.com/ubclaunchpad/inertia)
 * Contributing
      * [Guide](https://github.com/ubclaunchpad/inertia/blob/master/CONTRIBUTING.md#contributing)
