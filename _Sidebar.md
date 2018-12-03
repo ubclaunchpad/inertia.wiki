@@ -10,7 +10,7 @@
     * [Project Types](https://github.com/ubclaunchpad/inertia/wiki/Project-Compatibility)
     * [VPS Platforms](https://github.com/ubclaunchpad/inertia/wiki/VPS-Compatibility)
 * How Inertia Works
-    * [Motivation, Design, and Overview](https://github.com/ubclaunchpad/inertia#how-it-works)
+    * [Motivation and Design](https://github.com/ubclaunchpad/inertia#bulb-motivation-and-design)
     * [Continuous Deployment?](https://github.com/ubclaunchpad/inertia/wiki/Continuous-Deployment%3F)
     * [Architecture](https://github.com/ubclaunchpad/inertia/wiki/Architecture)
     * [Daemon, API, and Builds](https://github.com/ubclaunchpad/inertia/wiki/Daemon,-API,-and-Builds)
