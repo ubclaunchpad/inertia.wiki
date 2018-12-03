@@ -8,13 +8,13 @@ Internally, `inertiad` is backed by BoltDB, an embedded key-value store, which i
 
 See the [Architecture](https://github.com/ubclaunchpad/inertia/wiki/Architecture) page and the [design overview](https://github.com/ubclaunchpad/inertia#how-it-works) for more details.
 
-### Build Procedures
+## Build Procedures
 
 The daemon uses Docker's Golang client to communicate with the host's Docker socket, which is mounted into the daemon's container at startup. This is used to manage builds.
 
 Docker-compose is currently backed by a containerized version of `docker-compose`, and Dockerfile builds are executed through a custom `docker build` implementation using the Go API. The build code can be found in [package `build`](https://godoc.org/github.com/ubclaunchpad/inertia/daemon/inertiad/build). The legacy build code - used prior to v0.5.0, which included support for Heroku-style builds via `herokuish` - can be found in  [`bobheadxi/go-build`](https://godoc.org/github.com/bobheadxi/go-build).
 
-## API
+## Daemon API
 
 ### Core
 
