@@ -1,7 +1,7 @@
 * [Using Inertia](https://inertia.ubclaunchpad.com)
 * Releases
-    * [CLI Binaries](https://github.com/ubclaunchpad/inertia/releases/latest)
-    * [Daemon](https://github.com/ubclaunchpad/inertia/wiki/Daemon-Releases)
+    * [CLI](https://github.com/ubclaunchpad/inertia/releases/latest)
+    * [Daemon](https://cloud.docker.com/u/ubclaunchpad/repository/docker/ubclaunchpad/inertia/tags)
 * How Inertia Works
     * [Motivation and Design](https://github.com/ubclaunchpad/inertia#bulb-motivation-and-design)
     * [Continuous Deployment?](https://github.com/ubclaunchpad/inertia/wiki/Continuous-Deployment%3F)
