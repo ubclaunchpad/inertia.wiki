@@ -12,13 +12,4 @@
 
 <br>
 
-MacOS users can install the CLI using Homebrew:
-```bash
-$> brew install ubclaunchpad/tap/inertia
-```
-
-Windows users can install the CLI using Scoop:
-```bash
-$> scoop bucket add ubclaunchpad https://github.com/ubclaunchpad/scoop-bucket
-$> scoop install inertia
-```
+Check out our [Usage Guide](https://inertia.ubclaunchpad.com) for how to get started!
