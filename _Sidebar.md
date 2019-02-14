@@ -1,5 +1,5 @@
-* [Using Inertia](https://inertia.ubclaunchpad.com)
-* [Inertia CLI Command Reference](https://inertia.ubclaunchpad.com/cli/)
+* [Usage Guide](https://inertia.ubclaunchpad.com)
+* [CLI Command Reference](https://inertia.ubclaunchpad.com/cli/)
 * Releases
     * [CLI](https://github.com/ubclaunchpad/inertia/releases/latest)
     * [Daemon](https://cloud.docker.com/u/ubclaunchpad/repository/docker/ubclaunchpad/inertia/tags)
