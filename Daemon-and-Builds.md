@@ -16,29 +16,4 @@ Docker-compose is currently backed by a containerized version of `docker-compose
 
 ## Daemon API
 
-### Core
-
-Endpoint | Method | Function
-:---------- | :------------------: | ---
-`/` | `ANY` | Returns "ok" if daemon is online
-`/webhook` | `POST` | Receives payloads from a git host (ie GitHub)
-`/status` | `GET` | Returns information about current state of daemon
-`/up` | `POST` | Brings project online on remote
-`/down` | `POST` | Brings project offline on remote
-`/reset` | `POST` | Resets remote deployment configuration
-`/env` | `POST` | Set/remove custom environment variables
-`/env` | `GET` | Retrieves and lists custom environment variables
-
-### Users
-
-Endpoint | Method | Function
-:---------- | :------------------: | ---
-`/user/validate` | `GET` | Blank endpoint for validating a token
-`/user/login` | `POST` | Logs in user with given credentials
-`/user/logout` | `POST` | Logs out user
-`/user/list` | `GET` | Lists currently registered users
-`/user/add` | `POST` | Adds user with given credentials
-`/user/remove` | `POST` | Removes user
-`/user/reset` | `POST` | Resets all users
-`/user/totp/enable`  | `POST` | Enables TOTP for user
-`/user/totp/disable`  | `POST` | Disables TOTP for user
+The daemon exposes a REST API that the CLI and web app uses to interact with the daemon. The API reference can be found [here](https://inertia.ubclaunchpad.com/api/).
