@@ -9,7 +9,7 @@
     * [Motivation and Design](https://github.com/ubclaunchpad/inertia#bulb-motivation-and-design)
     * [Continuous Deployment?](https://github.com/ubclaunchpad/inertia/wiki/Continuous-Deployment%3F)
     * [Architecture](https://github.com/ubclaunchpad/inertia/wiki/Architecture)
-    * [Daemon, API, and Builds](https://github.com/ubclaunchpad/inertia/wiki/Daemon,-API,-and-Builds)
+    * [Daemon and Builds](https://github.com/ubclaunchpad/inertia/wiki/Daemon-and-Builds)
     * [Web App](https://github.com/ubclaunchpad/inertia/wiki/Web-App)
     * [CI Pipeline](https://github.com/ubclaunchpad/inertia/wiki/CI-Pipeline)
     * [Documentation](https://godoc.org/github.com/ubclaunchpad/inertia)
