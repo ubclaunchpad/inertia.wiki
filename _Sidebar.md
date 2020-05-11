@@ -12,7 +12,7 @@
     * [Daemon and Builds](https://github.com/ubclaunchpad/inertia/wiki/Daemon-and-Builds)
     * [Web App](https://github.com/ubclaunchpad/inertia/wiki/Web-App)
     * [CI Pipeline](https://github.com/ubclaunchpad/inertia/wiki/CI-Pipeline)
-    * [Documentation](https://godoc.org/github.com/ubclaunchpad/inertia)
+    * [Go Documentation](https://pkg.go.dev/github.com/ubclaunchpad/inertia?tab=doc)
 * Contributing
      * [Guide](https://github.com/ubclaunchpad/inertia/blob/master/CONTRIBUTING.md#contributing)
      * [Issues](https://github.com/ubclaunchpad/inertia/issues)
