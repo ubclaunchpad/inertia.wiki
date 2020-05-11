@@ -1,3 +1,7 @@
+> ⚠️ We have abandoned our web application efforts for now, and the existing web application code has been removed as of [#682](https://github.com/ubclaunchpad/inertia/pull/682).
+
+<br />
+
 Inertia's web app is built and included in the Inertia daemon's Docker container, and is served by the Inertia daemon.
 
 ### Architecture
