@@ -4,7 +4,7 @@
     * [API Reference](https://inertia.ubclaunchpad.com/api/)
 * Releases
     * [CLI](https://github.com/ubclaunchpad/inertia/releases/latest)
-    * [Daemon](https://cloud.docker.com/u/ubclaunchpad/repository/docker/ubclaunchpad/inertia/tags)
+    * [Daemon](https://github.com/orgs/ubclaunchpad/packages/container/package/inertiad)
 * How Inertia Works
     * [Motivation and Design](https://github.com/ubclaunchpad/inertia#bulb-motivation-and-design)
     * [Continuous Deployment?](https://github.com/ubclaunchpad/inertia/wiki/Continuous-Deployment%3F)
